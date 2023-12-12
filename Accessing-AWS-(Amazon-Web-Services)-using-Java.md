@@ -4,7 +4,7 @@ Accessing AWS (Amazon Web Services) using Java typically involves using the AWS 
 1. Set Up AWS Credentials:
 Before you can access AWS services, you need to set up your AWS credentials. You can do this by:
 
-Using AWS CLI:
+**Using AWS CLI:**
 
 bash
 Copy code
